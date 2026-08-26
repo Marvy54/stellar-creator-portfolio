@@ -8,6 +8,8 @@ import subprocess
 import sys
 import os
 
+import utils.transport
+import utils.session
 def run_command(cmd, description):
     """Run a shell command and handle errors"""
     print(f"🔄 {description}...")
